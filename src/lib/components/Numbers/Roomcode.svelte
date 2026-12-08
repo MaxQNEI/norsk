@@ -43,7 +43,6 @@
     <h1>ROMKODE</h1>
 
     {#if player === 1}
-        <!-- <input type="text" bind:value={roomcode} disabled /> -->
         <div class="input-text">{@html roomcode || "&nbsp;"}</div>
 
         <div class="buttons" class:allow>
@@ -70,7 +69,9 @@
     }
 
     .roomcode.player-2 {
-        grid-template-rows: max-content max-content 1fr;
+        align-content: center;
+        align-items: center;
+        grid-template-rows: repeat(3, max-content);
     }
 
     input,
@@ -83,18 +84,15 @@
         letter-spacing: 16px;
     }
 
-    button {
-        background: none;
+    .input-text {
+        font-size: xx-large;
     }
 
     .buttons {
         display: grid;
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: 1fr 1fr;
         grid-gap: 4px;
 
         transition: all 200ms ease-in-out;
-    }
-    .buttons.allow {
-        grid-template-columns: 1fr 2fr;
     }
 </style>
