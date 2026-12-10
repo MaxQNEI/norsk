@@ -1,4 +1,4 @@
-import { LinkNumbers } from "./links.js";
+import * as Links from "./links.js";
 
 /** @type {Array<import("#lib/types.js").Game>} */
 export const Games = [
@@ -18,7 +18,7 @@ export const Games = [
             no: "To spillere. Jobb sammen som et lag! Gi tallene til hverandre ett etter ett til dere når slutten.",
         },
         image: "game-numbers-320.png",
-        href: LinkNumbers(),
+        href: Links.LinkNumbers(),
         available: ["desktop", "mobile"],
         players: { required: 2 },
         disabled: false,
@@ -40,8 +40,35 @@ export const Games = [
             no: "Se på bildet. Skriv ordet på norsk. Vær rask og få flere poeng!",
         },
         image: "game-image-320.png",
-        href: "/image",
+        href: Links.LinkImage(),
         available: ["desktop"],
+        disabled: {
+            reason: {
+                en: "Coming soon",
+                no: "Kommer snart",
+            },
+        },
+        players: { required: 1 },
+    },
+
+    {
+        key: "formula",
+
+        title: {
+            en: "Formula",
+            no: "Formel",
+        },
+        stimulus: {
+            // en: "What is it? Type fast!",
+            // no: "Hva er det? Skriv fort!",
+        },
+        description: {
+            // en: "Look at the picture. Write the word in Norwegian. Be quick and get more points!",
+            // no: "Se på bildet. Skriv ordet på norsk. Vær rask og få flere poeng!",
+        },
+        image: "game-formula-320.png",
+        href: Links.LinkFormula(),
+        available: ["desktop", "mobile"],
         disabled: {
             reason: {
                 en: "Coming soon",
