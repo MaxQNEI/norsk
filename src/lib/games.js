@@ -59,12 +59,12 @@ export const Games = [
             no: "Formel",
         },
         stimulus: {
-            // en: "What is it? Type fast!",
-            // no: "Hva er det? Skriv fort!",
+            en: "...",
+            no: "...",
         },
         description: {
-            // en: "Look at the picture. Write the word in Norwegian. Be quick and get more points!",
-            // no: "Se på bildet. Skriv ordet på norsk. Vær rask og få flere poeng!",
+            en: "...",
+            no: "...",
         },
         image: "game-formula-320.png",
         href: Links.LinkFormula(),

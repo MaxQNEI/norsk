@@ -48,8 +48,12 @@
         <div class="patterns">
             {#each Formula.patterns as { formula, example: { breakdown } }, index}
                 <p>
-                    #{index + 1}. {formula.join(" + ")}<br />
-                    <i>{breakdown.map(({ token }) => token).join(" ")}.</i>
+                    {index + 1}. <b>{formula.join(" + ")}</b><br />
+                    <i>
+                        {@html breakdown
+                            .map(({ tag, token }) => `${tag}:<span style="text-decoration: underline;">${token}</span>`)
+                            .join(" ")}.
+                    </i>
                 </p>
             {/each}
         </div>
